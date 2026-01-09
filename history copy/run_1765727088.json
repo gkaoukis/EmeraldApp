@@ -1,0 +1,44 @@
+{
+    "pipeline": "EM-RAG",
+    "few_shot": true,
+    "company_key": "allbirds",
+    "company_display": "Allbirds",
+    "year": null,
+    "claim": "Allbirds reduced GHG emissions by 10% in 2020.",
+    "result": {
+        "label": "greenwashing",
+        "justification": "According to the passages from Allbirds's ESG report, they reduced GHG emissions by 7% in 2020.",
+        "subgraph": null,
+        "passages": [
+            {
+                "snippet_id": 1,
+                "content": "In 2020, Allbirds achieved a 7% reduction in greenhouse gas emissions intensity compared to 2019, while delivering 65% more packages globally."
+            },
+            {
+                "snippet_id": 2,
+                "content": "Our absolute carbon emissions decreased from 51.17 million metric tons CO2e in 2019 to 47.59 million metric tons CO2e in 2020."
+            },
+            {
+                "snippet_id": 3,
+                "content": "This reduction was driven by investments in renewable energy, with Allbirds reaching 65% renewable electricity across operations."
+            },
+            {
+                "snippet_id": 4,
+                "content": "In 2020, Allbirds achieved a 7% reduction in greenhouse gas emissions intensity compared to 2019, while delivering 65% more packages globally."
+            },
+            {
+                "snippet_id": 5,
+                "content": "Our absolute carbon emissions decreased from 51.17 million metric tons CO2e in 2019 to 47.59 million metric tons CO2e in 2020."
+            },
+            {
+                "snippet_id": 6,
+                "content": "This reduction was driven by investments in renewable energy, with Allbirds reaching 65% renewable electricity across operations."
+            },
+            {
+                "snippet_id": 7,
+                "content": "In 2020, Allbirds achieved a 7% reduction in greenhouse gas emissions intensity compared to 2019, while delivering 65% more packages globally."
+            }
+        ]
+    },
+    "timestamp": 1765727088
+}
