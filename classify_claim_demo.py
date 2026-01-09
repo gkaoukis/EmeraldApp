@@ -397,7 +397,7 @@ def classify_claim_with_extraction(
     
     # Initialize Neo4j connection
     try:
-        driver = GraphDatabase.driver("bolt://localhost:7687", auth=("neo4j", "emeraldmind"))
+        driver = GraphDatabase.driver("bolt://localhost:7687", auth=("neo4j", ""))
         driver.verify_connectivity()
         print("Connected to Neo4j")
     except Exception as e:
